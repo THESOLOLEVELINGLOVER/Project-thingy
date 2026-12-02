@@ -58,7 +58,6 @@
             border-radius: 4px;
         }
 
-        /* Something that makes the welcome page pop more */
         .welcome-banner {
             background-color: #f8f9fa;
             margin: 0 auto 2rem auto;
@@ -70,7 +69,6 @@
             max-width: 440px;
         }
 
-        /* Images for the hobbies mentioned above */
         .image-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -79,11 +77,11 @@
             max-width: 480px;
         }
 
-        /* Removes default link styling when a card is clickable */
         .card-link {
             text-decoration: none;
             color: inherit;
             display: block;
+            cursor: pointer;
         }
 
         .image-card {
@@ -92,11 +90,22 @@
             border-radius: 10px;
             overflow: hidden;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-            transition: transform 0.25s ease;
+            cursor: default;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
-        .image-card:hover {
+        /* Only clickable cards lift and show a subtle blue highlight */
+        .card-link .image-card {
+            cursor: pointer;
+        }
+
+        .card-link:hover .image-card {
             transform: translateY(-4px);
+            box-shadow: 0 8px 18px rgba(52, 152, 219, 0.22);
+        }
+
+        .card-link:hover figcaption {
+            color: #3498db;
         }
 
         .image-card img {
@@ -111,9 +120,9 @@
             font-size: 0.9rem;
             font-weight: 600;
             color: #2c3e50;
+            transition: color 0.2s ease;
         }
 
-        /* Button styling */
         .button-group {
             display: flex;
             justify-content: center;
@@ -138,7 +147,6 @@
             transform: translateY(-2px);
         }
 
-        /* button styling for external links */
         .btn-secondary {
             background-color: #0056b3;
         }
@@ -160,33 +168,34 @@
             🏊 Swimming &nbsp;•&nbsp; 🏸 Badminton &nbsp;•&nbsp; 🔧 Tech Repair &nbsp;•&nbsp; 🎮 Gaming
         </div>
 
-        <!-- 2x2 Image Showcase -->
         <div class="image-grid">
+            <a href="swimming.html" class="card-link">
+                <figure class="image-card">
+                    <img src="https://i.ibb.co/HTPbC3X2/images-2.jpg" alt="Swimming pool lanes">
+                    <figcaption>Swimming &rarr;</figcaption>
+                </figure>
+            </a>
+
             <figure class="image-card">
-                <img src="https://www.vivo.ca/wp-content/uploads/2025/03/DZIVER-230922-_DSF1347-WEB-1024x576.jpg" alt="Swimming pool lanes">
-                <figcaption>Swimming</figcaption>
-            </figure>
-            <figure class="image-card">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpOG3amcDDWqzOyHTRTeeVYjDdFpN5kXFtnWsRxFFPJXSw52-zQpa7DTlr&s=10" alt="Badminton racket and shuttlecock">
+                <img src="https://i.ibb.co/bgVSMFct/images.jpg" alt="Badminton racket and shuttlecock">
                 <figcaption>Badminton</figcaption>
             </figure>
+
             <figure class="image-card">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfM2O0tUDU0qlJ7X0s2QAVxDeox69x_TXNbKq2roomFw&s=10" alt="Repairing electronics on a workbench">
+                <img src="https://i.ibb.co/7xCPtPfq/images-3.jpg" alt="Repairing electronics on a workbench">
                 <figcaption>Tech Repair</figcaption>
             </figure>
-            <!-- Linked Gaming Card -->
+            
             <a href="games.html" class="card-link">
                 <figure class="image-card">
-                    <img src="https://assets-prd.ignimgs.com/2022/08/24/honkaistarrail-1661335005177.jpg" alt="Honkai Star Rail Image">
-                    <figcaption>Gaming</figcaption>
+                    <img src="https://i.ibb.co/8nH460mC/images-1.jpg" alt="Honkai Star Rail Image">
+                    <figcaption>Gaming &rarr;</figcaption>
                 </figure>
             </a>
         </div>
 
         <div class="button-group">
-            <!-- Links to the About Me page -->
             <a href="about.html" class="btn">About Me</a>
-            <!-- My other external links -->
             <a href="https://www.youtube.com/@exoled202" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">My YouTube Channel</a>
             <a href="https://lifesavingsociety.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Lifesaving Course</a>
         </div>
@@ -194,3 +203,4 @@
 
 </body>
 </html>
+
