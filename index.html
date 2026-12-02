@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Welcome</title>
     <style>
-      
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
@@ -22,11 +21,42 @@
 
         .container {
             background: white;
-            padding: 3.5rem 2.5rem;
+            padding: 2rem 2.5rem 3.5rem 2.5rem;
             border-radius: 15px;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
             max-width: 600px;
             width: 90%;
+        }
+
+        /* --- Navigation Menu --- */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 8px 14px;
+            border-radius: 6px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .navbar a:hover {
+            background-color: #f0f7fc;
+            color: #3498db;
+        }
+
+        .navbar a.active {
+            background-color: #d6eaf8;
+            color: #2c3e50;
         }
 
         h1 {
@@ -94,7 +124,6 @@
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
-        /* Only clickable cards lift and show a subtle blue highlight */
         .card-link .image-card {
             cursor: pointer;
         }
@@ -159,6 +188,13 @@
 <body>
 
     <main class="container">
+        <nav class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="swimming.html">Swimming</a>
+            <a href="games.html">Gaming</a>
+            <a href="about.html">About Me</a>
+        </nav>
+
         <h1>Welcome!</h1>
         <p class="subtitle">Thanks for stopping by my corner of the web</p>
         
@@ -171,24 +207,24 @@
         <div class="image-grid">
             <a href="swimming.html" class="card-link">
                 <figure class="image-card">
-                    <img src="https://i.ibb.co/HTPbC3X2/images-2.jpg" alt="Swimming pool lanes">
+                    <img src="https://ibb.co" alt="Swimming pool lanes">
                     <figcaption>Swimming &rarr;</figcaption>
                 </figure>
             </a>
 
             <figure class="image-card">
-                <img src="https://i.ibb.co/bgVSMFct/images.jpg" alt="Badminton racket and shuttlecock">
+                <img src="https://ibb.co" alt="Badminton racket and shuttlecock">
                 <figcaption>Badminton</figcaption>
             </figure>
 
             <figure class="image-card">
-                <img src="https://i.ibb.co/7xCPtPfq/images-3.jpg" alt="Repairing electronics on a workbench">
+                <img src="https://ibb.co" alt="Repairing electronics on a workbench">
                 <figcaption>Tech Repair</figcaption>
             </figure>
             
             <a href="games.html" class="card-link">
                 <figure class="image-card">
-                    <img src="https://i.ibb.co/8nH460mC/images-1.jpg" alt="Honkai Star Rail Image">
+                    <img src="https://ibb.co" alt="Honkai Star Rail Image">
                     <figcaption>Gaming &rarr;</figcaption>
                 </figure>
             </a>
@@ -196,11 +232,12 @@
 
         <div class="button-group">
             <a href="about.html" class="btn">About Me</a>
-            <a href="https://www.youtube.com/@exoled202" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">My YouTube Channel</a>
+            <a href="https://youtube.com/@exoled202" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">My YouTube Channel</a>
             <a href="https://lifesavingsociety.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Lifesaving Course</a>
         </div>
     </main>
 
 </body>
 </html>
+
 
