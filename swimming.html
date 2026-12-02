@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifeguard Progression</title>
+    <style>
+      
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 2rem 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background: white;
+            padding: 3rem 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 90%;
+        }
+
+        h1 {
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+            font-size: 2.5rem;
+            color: #2c3e50;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: #2c3e50;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #3498db;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        mark {
+            background-color: #d6eaf8;
+            color: #2c3e50;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+    
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            margin: 0 auto 2rem auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 12px 15px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        th:first-child {
+            border-top-left-radius: 8px;
+            border-bottom-left-radius: 8px;
+        }
+
+        th:last-child {
+            border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+
+        td {
+            background-color: #f8f9fa;
+            padding: 12px 15px;
+            color: #444;
+            font-size: 0.98rem;
+            line-height: 1.5;
+            vertical-align: top;
+        }
+
+        
+        td:first-child {
+            border-left: 4px solid #3498db;
+            border-top-left-radius: 8px;
+            border-bottom-left-radius: 8px;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        td:last-child {
+            border-top-right-radius: 8px;
+            border-bottom-right-radius: 8px;
+        }
+
+     
+        tr.goal-row td {
+            background-color: #ebf5fb;
+        }
+
+        tr.goal-row td:first-child {
+            border-left-color: #2c3e50;
+        }
+
+      
+        .button-group {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #3498db;
+            color: #ffffff;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        .btn-back {
+            background-color: #7f8c8d;
+        }
+
+        .btn-back:hover {
+            background-color: #6c7a7d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Lifeguard Path</h1>
+        <p class="subtitle">From beginner swimmer to certified lifeguard</p>
+        <p>When I was little I used to be afraid of the water,and wouldn't even skim the water. Now I'm taking the National lifeguard course to become a certified lifesaver! Below are the level progression's and age groups for each one.</p>
+
+        <h2>Certification Levels</h2>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Prerequisites</th>
+                        <th>What You Learn</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1. Swimmer 1–6</td>
+                        <td>Ages 5+</td>
+                        <td>Core swimming strokes, treading water, and deep-water comfort.</td>
+                    </tr>
+                    <tr>
+                        <td>2. Swim Patrol</td>
+                        <td>Ages 8–12<br><i>(Swimmer 6)</i></td>
+                        <td>Timed distance swims, basic first aid, and non-contact rescues.</td>
+                    </tr>
+                    <tr>
+                        <td>3. Bronze Star</td>
+                        <td>Ages 11–14<br><i>(Optional)</i></td>
+                        <td>Problem-solving, self-rescue, resuscitation, and a 400m timed swim.</td>
+                    </tr>
+                    <tr>
+                        <td>4. Bronze Medallion</td>
+                        <td><b>Age 13+</b> or Bronze Star</td>
+                        <td>Water rescue judgment, tows, carries, and a 400m endurance swim.</td>
+                    </tr>
+                    <tr>
+                        <td>5. Bronze Cross</td>
+                        <td>Bronze Medallion + Basic First Aid</td>
+                        <td>Multi-victim rescues, spinal injury care, and assistant lifeguarding.</td>
+                    </tr>
+                    <tr>
+                        <td>6. Intermediate First Aid</td>
+                        <td>No prerequisites</td>
+                        <td>CPR-C, AED operation, airway emergencies, and fracture/bleeding care.</td>
+                    </tr>
+                    <tr class="goal-row">
+                        <td>7. National Lifeguard</td>
+                        <td><b>Age 15+</b>, Bronze Cross &amp; First Aid</td>
+                        <td>Pool surveillance, team rescues, physical standards, and emergency plans.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="button-group">
+            <a href="index.html" class="btn btn-back">&larr; Back to Home</a>
+            <a href="https://lifesavingsociety.com" target="_blank" rel="noopener noreferrer" class="btn">My Lifesaving Course</a>
+        </div>
+    </div>
+
+</body>
+</html>
